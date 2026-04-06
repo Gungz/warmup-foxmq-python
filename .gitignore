@@ -1,0 +1,6 @@
+__pycache__
+foxmq
+foxmq.d
+.agent
+.venv
+.ruff_cache
